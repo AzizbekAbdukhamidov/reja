@@ -84,7 +84,7 @@ rl.question("Harfni kiriting: ", (harf) => {
 // }
 
 
-// THEN/CATCH FUNCTION
+// call via THEN/CATCH FUNCTION
 // console.log("passed here 0");
 // maslahatBering(25)
 //     .then((data) => {
@@ -96,7 +96,7 @@ rl.question("Harfni kiriting: ", (harf) => {
 // console.log("passed here 1");
 
 
-// ASYNC/AWAIT FUNCTION
+// call via ASYNC/AWAIT FUNCTION
 // async function run() {
 //     let javob = await maslahatBering(25);
 //     console.log("javob:", javob);
