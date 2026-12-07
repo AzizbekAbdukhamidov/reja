@@ -1,24 +1,44 @@
-// TASK A
-
+//TASK B
 const readline = require('readline');
 const rl = readline.createInterface({ input: process.stdin, output: process.stdout });
 
-function countLetter(harf, soz) {
+function countDigits(son) {
     let count = 0;
-    for (let i = 0; i < soz.length; i++) {
-        if (soz[i] === harf) {
+    const raqamlar = "0123456789";
+    for (let i = 0; i < son.length; i++) {
+        if (raqamlar.includes(son[i])) {
             count++;
         }
     }
     return count;
 }
 
-rl.question("Harfni kiriting: ", (harf) => {
-    rl.question("So'zni kiriting: ", (soz) => {
-        console.log(countLetter(harf, soz));
-        rl.close();
-    });
+rl.question("Enter a string: ", (input) => {
+    console.log(countDigits(input));
+    rl.close();
 });
+
+// TASK A
+
+// const readline = require('readline');
+// const rl = readline.createInterface({ input: process.stdin, output: process.stdout });
+
+// function countLetter(harf, soz) {
+//     let count = 0;
+//     for (let i = 0; i < soz.length; i++) {
+//         if (soz[i] === harf) {
+//             count++;
+//         }
+//     }
+//     return count;
+// }
+
+// rl.question("Harfni kiriting: ", (harf) => {
+//     rl.question("So'zni kiriting: ", (soz) => {
+//         console.log(countLetter(harf, soz));
+//         rl.close();
+//     });
+// });
 
 //-------------------------------------------------------------------------------------------
 
