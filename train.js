@@ -1,22 +1,37 @@
-//TASK B
-const readline = require('readline');
-const rl = readline.createInterface({ input: process.stdin, output: process.stdout });
+//TASK C
 
-function countDigits(son) {
-    let count = 0;
-    const raqamlar = "0123456789";
-    for (let i = 0; i < son.length; i++) {
-        if (raqamlar.includes(son[i])) {
-            count++;
-        }
+function checkContent(soz1, soz2) {
+    if(soz1.length !== soz2.length) {
+        return false;
     }
-    return count;
-}
 
-rl.question("Enter a string: ", (input) => {
-    console.log(countDigits(input));
-    rl.close();
-});
+    soz1 = soz1.split("").sort().join("");
+    soz2 = soz2.split("").sort().join("");
+
+    return soz1 === soz2;
+}
+console.log(checkContent("mitgroup", "gmtiprou"));
+
+//TASK B
+
+// const readline = require('readline');
+// const rl = readline.createInterface({ input: process.stdin, output: process.stdout });
+
+// function countDigits(son) {
+//     let count = 0;
+//     const raqamlar = "0123456789";
+//     for (let i = 0; i < son.length; i++) {
+//         if (raqamlar.includes(son[i])) {
+//             count++;
+//         }
+//     }
+//     return count;
+// }
+
+// rl.question("Enter a string: ", (input) => {
+//     console.log(countDigits(input));
+//     rl.close();
+// });
 
 // TASK A
 
